@@ -1,0 +1,6 @@
+{
+  "name": "علي مثنى حسن · ملف اللاعب | FotMob",
+  "description": "الملف الإحصائي والرياضي الشامل للاعب علي مثنى حسن، مهاجم نادي القوة الجوية والمنتخب العراقي بالقميص رقم 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
